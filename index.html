@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="darkreader-lock">
+    <title>URL Encoder/Decoder</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;⚙️&lt;/text&gt;&lt;/svg&gt;"
+    />
+    <link rel="stylesheet" href="assets/stylesheets/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>URL Encoder/Decoder</h1>
+        <button id="theme-toggle" class="theme-toggle" title="Toggle theme">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </header>
+
+      <main>
+        <div class="input-section">
+          <label for="input-text">Input</label>
+          <textarea id="input-text"></textarea>
+        </div>
+
+        <div class="controls">
+          <div class="button-group">
+            <button id="encode-btn" class="btn primary">Encode</button>
+            <button id="decode-btn" class="btn secondary">Decode</button>
+            <button id="clear-btn" class="btn tertiary">Clear</button>
+          </div>
+        </div>
+
+        <div class="output-section">
+          <div class="output-header">
+            <label for="output-text">Output</label>
+            <button
+              id="copy-btn"
+              class="btn copy-btn"
+              title="Copy to clipboard"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path
+                  d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                ></path>
+              </svg>
+              Copy
+            </button>
+          </div>
+          <textarea id="output-text" readonly></textarea>
+        </div>
+      </main>
+    </div>
+
+    <script src="assets/javascripts/script.js"></script>
+  </body>
+</html>
